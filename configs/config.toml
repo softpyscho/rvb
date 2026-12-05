@@ -266,3 +266,19 @@ apkmirror-dlurl = "https://www.apkmirror.com/apk/oasisfeng/greenify"
 github-dlurl = "https://github.com/softpyscho/apkforge/releases/tag/com.oasisfeng.greenify"
 uptodown-dlurl = "https://greenify.en.uptodown.com/android"
 apkpure-dlurl = "https://apkpure.com/greenify/com.oasisfeng.greenify"
+
+# ----------------------------------------------------------------------------------------------------
+# BIRDY141/Birdy-Patches — YouTube for Android TV.
+[YouTube-TV]
+patches-source = "BIRDY141/Birdy-Patches"
+pkg-name = "com.google.android.youtube.tv"
+# APKMirror's YouTube TV build is a single armeabi-v7a APK (the bundle's own notes say so), so the
+# file-level arm64-v8a default would find nothing to download.
+arch = "arm-v7a"
+badge-color = "FF0000"
+badge-icon = "youtubetv"
+version = "auto"
+# Only APKMirror is named for the version: Uptodown's page for this package is not verified. APKPure is the
+# last-resort store; its slug is cosmetic, the package id is what it matches on.
+apkmirror-dlurl = "https://www.apkmirror.com/apk/google-inc/youtube-for-android-tv-android-tv/"
+apkpure-dlurl = "https://apkpure.com/youtube-for-android-tv/com.google.android.youtube.tv"
