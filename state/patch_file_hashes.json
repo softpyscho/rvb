@@ -28,8 +28,8 @@
   "morpheapp/morphe-patches": {
     "beta": {},
     "stable": {
-      "com.reddit.frontpage": "37481eb47f3cdf26e3e41d00aa0605f1",
-      "shared": "68538fa20773c87b6443d10f3b68cbdb"
+      "com.reddit.frontpage": "ce8e35e28c03a10217c793cb74bf91a3",
+      "shared": "62c3208c5c00e15c74714d1564e62458"
     }
   },
   "paresh-maheshwari/paresh-patches": {
