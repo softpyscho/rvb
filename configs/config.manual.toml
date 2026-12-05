@@ -4,35 +4,17 @@
 #   git commit -am "chore(config): ..." && git push
 # and run Manual CI.
 #
-# Currently: three stock apps mirrored unmodified, each pulled as directly as its vendor allows. Keys sit
-# on each app because build.sh takes no file-level `version` from a TOML it reads directly.
-mirror = true
-brand = "Mirror"
-arch = "arm64-v8a"
+# Currently: YouTube TV from BIRDY141/Birdy-Patches, the same entry as in configs/config.toml, to build it
+# before the watcher has seen it. Keys sit on the app because build.sh takes no file-level `version` from
+# a TOML it reads directly. The three stock mirrors that were here (Stremio, Bitget, RedotPay) are in git
+# history; this file has no `mirror = true`, so nothing here is a stock re-host.
+brand = "Morphe"
 
-[Stremio]
-version = "latest"
-app-name = "Stremio"
-pkg-name = "com.stremio.one"
-# The vendor's own per-arch APK from stremio.com/downloads; the file name carries package and version.
-direct-dlurl = "https://dl.strem.io/android/v2.3.2-android/com.stremio.one-2.3.2-7145730-arm64-v8a.apk"
-
-[Bitget]
-version = "latest"
-app-name = "Bitget"
-pkg-name = "com.bitget.exchange"
-# The vendor's own APK behind bitget.com/download's "Android 1" button: static.bitget.com + the
-# androidLink from /v1/mix/public/getH5DownloadConfig + the app version + ".apk". The version is in
-# the URL, so bump it by hand. The stores only serve split bundles, which a mirror will not re-sign.
-direct-dlurl = "https://static.bitget.com/apps/android/bitget-ant7-3.0.1.apk"
-apkmirror-dlurl = "https://www.apkmirror.com/apk/bg-limited/bitget-buy-sell-crypto/"
-uptodown-dlurl = "https://bitget.en.uptodown.com/android"
-
-[RedotPay]
-version = "latest"
-app-name = "RedotPay"
-pkg-name = "com.redotpay"
-# The vendor's own APK from redotpay.com/app-download. Its name carries no version ("latest"); a mirror
-# publishes under the versionName the APK itself reports, so that is enough.
-direct-dlurl = "https://rp-static-apne1.s3.ap-northeast-1.amazonaws.com/app/redotpay-latest.apk"
-uptodown-dlurl = "https://redotpay.en.uptodown.com/android"
+[YouTube-TV]
+patches-source = "BIRDY141/Birdy-Patches"
+pkg-name = "com.google.android.youtube.tv"
+# APKMirror's YouTube TV build is a single armeabi-v7a APK, so the usual arm64-v8a would find nothing.
+arch = "arm-v7a"
+version = "auto"
+apkmirror-dlurl = "https://www.apkmirror.com/apk/google-inc/youtube-for-android-tv-android-tv/"
+apkpure-dlurl = "https://apkpure.com/youtube-for-android-tv/com.google.android.youtube.tv"
