@@ -122,6 +122,20 @@ published build; the table is refreshed by CI after every build from the app con
 
 ---
 
+### <img src="https://img.shields.io/badge/Birdy141%20%2F%20Birdy%20Patches-4500FF?style=for-the-badge&logo=github&logoColor=white" alt="Birdy141 / Birdy Patches">
+
+> **Source:** [`BIRDY141/Birdy-Patches`](https://github.com/BIRDY141/Birdy-Patches)
+
+<div align="center">
+
+| App | Version | Channel | APK Source | Patches | Obtainium |
+|:---|:-------:|:-------:|:----------:|:--------|:---------:|
+| [![YouTube TV](https://img.shields.io/badge/YouTube%20TV-FF0000?style=flat-square&logo=youtubetv&logoColor=%23FFFFFF)](https://play.google.com/store/apps/details?id=com.google.android.youtube.tv) | ![recommended](https://img.shields.io/badge/recommended-v8.03.302-FF0000?logo=android&logoColor=white)<br>![built](https://img.shields.io/badge/built-v8.03.302-FF0000?logo=android&logoColor=white) | ✅ Stable | [APKMirror](https://www.apkmirror.com/apk/google-inc/youtube-for-android-tv-android-tv) | <details><summary><b>6 patches</b></summary><br>`BirdyTV settings and scripts`<br>`Custom branding`<br>`Disable start on boot`<br>`Fix volume keys`<br>`GmsCore support`<br>`Run without Google Play Services`</details> | [![Add to Obtainium](https://img.shields.io/badge/Add_to_Obtainium-8b5cf6?style=flat-square&logo=android&logoColor=white)](https://apps.obtainium.imranr.dev/redirect?r=obtainium%3A%2F%2Fapp%2F%7B%22id%22%3A%22com.google.android.youtube.tv%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Fsoftpyscho%2Frvb%2Freleases%2Fexpanded_assets%2Fstable%22%2C%22author%22%3A%22softpyscho%22%2C%22name%22%3A%22YouTube%20TV%22%2C%22installedVersion%22%3A%22%22%2C%22latestVersion%22%3A%22%22%2C%22apkUrls%22%3A%22%5B%5D%22%2C%22otherAssetUrls%22%3A%22%5B%5D%22%2C%22preferredApkIndex%22%3A0%2C%22additionalSettings%22%3A%22%7B%5C%22intermediateLink%5C%22%3A%5B%5D%2C%5C%22customLinkFilterRegex%5C%22%3A%5C%22%2Fyoutube-tv-morphe-v%5B%5E%2F%5D%2B-arm-v7a%5C%5C%5C%5C.apk%24%5C%22%2C%5C%22filterByLinkText%5C%22%3Afalse%2C%5C%22matchLinksOutsideATags%5C%22%3Afalse%2C%5C%22skipSort%5C%22%3Afalse%2C%5C%22reverseSort%5C%22%3Afalse%2C%5C%22sortByLastLinkSegment%5C%22%3Atrue%2C%5C%22versionExtractWholePage%5C%22%3Afalse%2C%5C%22requestHeader%5C%22%3A%5B%7B%5C%22requestHeader%5C%22%3A%5C%22User-Agent%3A%20Mozilla%2F5.0%20%28Linux%3B%20Android%2010%3B%20K%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F114.0.0.0%20Mobile%20Safari%2F537.36%5C%22%7D%5D%2C%5C%22defaultPseudoVersioningMethod%5C%22%3A%5C%22partialAPKHash%5C%22%2C%5C%22trackOnly%5C%22%3Afalse%2C%5C%22versionExtractionRegEx%5C%22%3A%5C%22%2Fyoutube-tv-morphe-v%28.%2B%29-arm-v7a%5C%5C%5C%5C.apk%24%5C%22%2C%5C%22matchGroupToUse%5C%22%3A%5C%221%5C%22%2C%5C%22versionDetection%5C%22%3Afalse%2C%5C%22useVersionCodeAsOSVersion%5C%22%3Afalse%2C%5C%22apkFilterRegEx%5C%22%3A%5C%22%5C%22%2C%5C%22invertAPKFilter%5C%22%3Afalse%2C%5C%22autoApkFilterByArch%5C%22%3Afalse%2C%5C%22appName%5C%22%3A%5C%22%5C%22%2C%5C%22appAuthor%5C%22%3A%5C%22%5C%22%2C%5C%22shizukuPretendToBeGooglePlay%5C%22%3Afalse%2C%5C%22allowInsecure%5C%22%3Afalse%2C%5C%22exemptFromBackgroundUpdates%5C%22%3Afalse%2C%5C%22skipUpdateNotifications%5C%22%3Afalse%2C%5C%22about%5C%22%3A%5C%22%5C%22%2C%5C%22refreshBeforeDownload%5C%22%3Afalse%7D%22%2C%22lastUpdateCheck%22%3Anull%2C%22pinned%22%3Afalse%2C%22categories%22%3A%5B%5D%2C%22releaseDate%22%3Anull%2C%22changeLog%22%3Anull%2C%22overrideSource%22%3A%22HTML%22%2C%22allowIdChange%22%3Afalse%2C%22pendingRepoRenameUrl%22%3Anull%7D) |
+
+</div>
+
+---
+
 ### <img src="https://img.shields.io/badge/Crimera%20%2F%20Piko-4500FF?style=for-the-badge&logo=github&logoColor=white" alt="Crimera / Piko">
 
 > **Source:** [`crimera/piko`](https://github.com/crimera/piko)
