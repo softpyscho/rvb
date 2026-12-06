@@ -1,4 +1,11 @@
 {
+  "BIRDY141/Birdy-Patches": {
+    "blocked": false,
+    "host": "github",
+    "repo": "BIRDY141/Birdy-Patches",
+    "stable": "v2.6.0",
+    "stable_date": "2026-12-05T23:45:20Z"
+  },
   "MorpheApp/morphe-patches": {
     "blocked": false,
     "host": "github",

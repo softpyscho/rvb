@@ -6,6 +6,12 @@
     },
     "stable": {}
   },
+  "birdy141/birdy-patches": {
+    "stable": {
+      "com.google.android.youtube.tv": "a8869ea79904d9a8dbf13ab65963541e",
+      "shared": "231f2201fd8af501456a85b4547f115a"
+    }
+  },
   "crimera/piko": {
     "beta": {
       "com.instagram.android": "90b1539aa4fd996d64df92684f5747b4",

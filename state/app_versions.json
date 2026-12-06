@@ -111,7 +111,7 @@
     "keys": [
       "Oxygen-Customizer"
     ],
-    "version": "2211"
+    "version": "2212"
   },
   "WhatsApp": {
     "keys": [
@@ -130,5 +130,11 @@
       "Adobe-Scan"
     ],
     "version": "26.10.06"
+  },
+  "YouTube-TV": {
+    "keys": [
+      "YouTube-TV"
+    ],
+    "version": "patch-driven"
   }
 }
