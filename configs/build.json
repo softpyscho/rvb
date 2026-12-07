@@ -85,8 +85,7 @@
     "version": "latest",
     "github-dlurl": "https://github.com/eltavine/Duck-Detector-Refactoring",
     "github-release-regex": "^nightly-",
-    "github-newest": true,
-    "enabled": false
+    "github-newest": true
   },
   "Oxygen-Customizer": {
     "arch": "all",
@@ -162,8 +161,7 @@
     "version": "auto",
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/x-corp/twitter",
     "uptodown-dlurl": "https://twitter.en.uptodown.com/android",
-    "apkpure-dlurl": "https://apkpure.com/twitter/com.twitter.android",
-    "enabled": false
+    "apkpure-dlurl": "https://apkpure.com/twitter/com.twitter.android"
   },
   "Instagram": {
     "arch": "arm64-v8a",
@@ -176,8 +174,7 @@
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/instagram/instagram-instagram",
     "uptodown-dlurl": "https://instagram.en.uptodown.com/android",
     "github-dlurl": "https://github.com/softpyscho/apkforge/releases/tag/com.instagram.android",
-    "apkpure-dlurl": "https://apkpure.com/instagram/com.instagram.android",
-    "enabled": false
+    "apkpure-dlurl": "https://apkpure.com/instagram/com.instagram.android"
   },
   "Alarmy": {
     "arch": "arm64-v8a",
@@ -254,6 +251,7 @@
     "badge-icon": "youtubetv",
     "version": "auto",
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/google-inc/youtube-for-android-tv-android-tv/",
-    "apkpure-dlurl": "https://apkpure.com/youtube-for-android-tv/com.google.android.youtube.tv"
+    "apkpure-dlurl": "https://apkpure.com/youtube-for-android-tv/com.google.android.youtube.tv",
+    "enabled": false
   }
 }

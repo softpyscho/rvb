@@ -31,8 +31,8 @@
     "blocked": false,
     "host": "github",
     "repo": "crimera/piko",
-    "stable": "v3.11.1",
-    "stable_date": "2026-11-10T12:59:39Z"
+    "stable": "v3.12.0",
+    "stable_date": "2026-12-06T15:00:52Z"
   },
   "hoo-dles/morphe-patches": {
     "blocked": true,

@@ -18,9 +18,9 @@
       "shared": "af8e6b25a156bf0a8dd0cc8a238f9f09"
     },
     "stable": {
-      "com.instagram.android": "c13b67ded64f5888dbca1c35c14977ad",
-      "com.twitter.android": "333e61cd2831aace8ead433d56722a39",
-      "shared": "0a00b99b1db2284e02de7fc0da0a6b5d"
+      "com.instagram.android": "ccb19d971da0e3be6213da3eb2d8c0de",
+      "com.twitter.android": "191376a2b4968d579f96e95f82bfe024",
+      "shared": "d137aa2f035da05edb86a97ec52307f7"
     }
   },
   "hoo-dles/morphe-patches": {
