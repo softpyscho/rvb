@@ -8,8 +8,8 @@
   },
   "birdy141/birdy-patches": {
     "stable": {
-      "com.google.android.youtube.tv": "a8869ea79904d9a8dbf13ab65963541e",
-      "shared": "231f2201fd8af501456a85b4547f115a"
+      "com.google.android.youtube.tv": "026b913731db3c7dbd3545b833a0500d",
+      "shared": "1fdf1a8a6842895a4ff7dc64b75eb7d7"
     }
   },
   "crimera/piko": {
