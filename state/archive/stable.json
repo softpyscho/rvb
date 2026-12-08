@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-07T00:32:07Z"
+    "publishedAt": "2026-12-08T06:14:56Z"
   },
   "files": {
     "redotpay-v3.14.4-arm64-v8a.apk": {
@@ -184,84 +184,6 @@
       "publishedAt": "2026-11-04T15:36:50Z",
       "apkSource": "apkmirror",
       "recommendedVersion": "5.1.1",
-      "experimental": false
-    },
-    "instagram-morphe-v447.0.0.55.81-arm64-v8a.apk": {
-      "name": "instagram-morphe",
-      "version": "447.0.0.55.81",
-      "appKey": "instagram",
-      "appName": "Instagram",
-      "arch": "arm64",
-      "fileType": "APK",
-      "brandKey": "morphe",
-      "brandName": "Morphe",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.instagram.android",
-      "patchSources": [
-        "crimera/patches-3.10.0.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/crimera/piko/releases/tag/v3.10.0"
-      ],
-      "appliedPatches": [
-        "Add settings",
-        "Change like animation",
-        "Change version code",
-        "Copy comment",
-        "Custom font",
-        "Custom sharing domain",
-        "Customise story ring size",
-        "Customise story timestamp",
-        "Customize navigation bar",
-        "Disable Reels scrolling",
-        "Disable ads",
-        "Disable comments",
-        "Disable discover people",
-        "Disable double tap like",
-        "Disable explore",
-        "Disable highlights",
-        "Disable stories",
-        "Disable story flipping",
-        "Disable swipe to create",
-        "Disable typing status",
-        "Disable video autoplay",
-        "Download media",
-        "Download voice message",
-        "External downloader",
-        "Filter stories",
-        "Focus Lock",
-        "Friendship status indicator",
-        "Hide Reels follow button",
-        "Hide group creation button on sharesheet",
-        "Hide notes tray",
-        "Hide reshare button",
-        "Hide save buttons",
-        "Hide share button",
-        "Hide stories tray",
-        "Hide suggested content",
-        "Improve image viewing",
-        "Inbox lock",
-        "Limit feed to following profiles",
-        "Loop story",
-        "Mark chat as read manually",
-        "More options on post",
-        "More options on profile",
-        "Open links externally",
-        "Recommended flags",
-        "Remove empty bottom space",
-        "Sanitize share links",
-        "Save Instants",
-        "Save deleted messages",
-        "Save media comment",
-        "Theme",
-        "Unlock developer options",
-        "View story mentions"
-      ],
-      "originBuild": "260005",
-      "publishedAt": "2026-11-04T15:36:50Z",
-      "apkSource": "apkmirror",
-      "recommendedVersion": "447.0.0.55.81",
       "experimental": false
     },
     "mix-archive-v3.24-arm64-v8a.apk": {
@@ -1030,48 +952,6 @@
       "recommendedVersion": null,
       "resigned": false
     },
-    "Duck.Detector-nightly-2026-12-04-efe4afe0.apk": {
-      "name": "duck-detector",
-      "version": "nightly-2026-12-04-efe4afe0",
-      "appKey": "duckdetector",
-      "appName": "Duck Detector",
-      "arch": "all",
-      "fileType": "APK",
-      "brandKey": "mirror",
-      "brandName": "Mirror",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.eltavine.duckdetector",
-      "patchSources": [],
-      "changelogs": [],
-      "appliedPatches": [],
-      "originBuild": "260030",
-      "publishedAt": "2026-12-05T01:10:53Z",
-      "apkSource": "github",
-      "recommendedVersion": null,
-      "resigned": false
-    },
-    "oxygen-customizer-vnightly-213-2211-all.apk": {
-      "name": "oxygen-customizer",
-      "version": "nightly-213-2211",
-      "appKey": "oxygencustomizer",
-      "appName": "Oxygen Customizer",
-      "arch": "all",
-      "fileType": "APK",
-      "brandKey": "mirror",
-      "brandName": "Mirror",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "it.dhd.oxygencustomizer",
-      "patchSources": [],
-      "changelogs": [],
-      "appliedPatches": [],
-      "originBuild": "260030",
-      "publishedAt": "2026-12-05T01:10:53Z",
-      "apkSource": "actions",
-      "recommendedVersion": null,
-      "resigned": false
-    },
     "redotpay-v4.0.1-arm64-v8a.apk": {
       "name": "redotpay",
       "version": "4.0.1",
@@ -1127,21 +1007,20 @@
       "subVariant": null,
       "packageName": "app.birdytv.android.youtube.tv",
       "patchSources": [
-        "BIRDY141/patches-2.6.0.mpp"
+        "BIRDY141/patches-2.7.3.mpp"
       ],
       "changelogs": [
-        "https://github.com/BIRDY141/Birdy-Patches/releases/tag/v2.6.0"
+        "https://github.com/BIRDY141/Birdy-Patches/releases/tag/v2.7.3"
       ],
       "appliedPatches": [
         "BirdyTV settings and scripts",
         "Change package name",
         "Custom branding",
         "Disable start on boot",
-        "Fix volume keys",
-        "GmsCore support"
+        "Fix volume keys"
       ],
-      "originBuild": "260033",
-      "publishedAt": "2026-12-06T00:24:10Z",
+      "originBuild": "260035",
+      "publishedAt": "2026-12-08T06:14:34Z",
       "apkSource": "apkmirror",
       "recommendedVersion": "8.03.302",
       "experimental": false
@@ -1305,6 +1184,48 @@
       "apkSource": "actions",
       "recommendedVersion": null,
       "resigned": false
+    },
+    "Duck.Detector-nightly-2026-12-07-5fce0b26.apk": {
+      "name": "duck-detector",
+      "version": "nightly-2026-12-07-5fce0b26",
+      "appKey": "duckdetector",
+      "appName": "Duck Detector",
+      "arch": "all",
+      "fileType": "APK",
+      "brandKey": "mirror",
+      "brandName": "Mirror",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.eltavine.duckdetector",
+      "patchSources": [],
+      "changelogs": [],
+      "appliedPatches": [],
+      "originBuild": "260035",
+      "publishedAt": "2026-12-08T06:14:34Z",
+      "apkSource": "github",
+      "recommendedVersion": null,
+      "resigned": false
+    },
+    "stremio-v2.7.0-arm64-v8a.apk": {
+      "name": "stremio",
+      "version": "2.7.0",
+      "appKey": "stremio",
+      "appName": "Stremio",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "mirror",
+      "brandName": "Mirror",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.stremio.one",
+      "patchSources": [],
+      "changelogs": [],
+      "appliedPatches": [],
+      "originBuild": "260035",
+      "publishedAt": "2026-12-08T06:14:34Z",
+      "apkSource": "apkmirror",
+      "recommendedVersion": null,
+      "resigned": true
     }
   }
 }
