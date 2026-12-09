@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-08T06:14:56Z"
+    "publishedAt": "2026-12-09T03:53:16Z"
   },
   "files": {
     "redotpay-v3.14.4-arm64-v8a.apk": {
@@ -910,27 +910,6 @@
       "recommendedVersion": null,
       "resigned": false
     },
-    "stremio-v2.6.0-arm64-v8a.apk": {
-      "name": "stremio",
-      "version": "2.6.0",
-      "appKey": "stremio",
-      "appName": "Stremio",
-      "arch": "arm64",
-      "fileType": "APK",
-      "brandKey": "mirror",
-      "brandName": "Mirror",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.stremio.one",
-      "patchSources": [],
-      "changelogs": [],
-      "appliedPatches": [],
-      "originBuild": "260024",
-      "publishedAt": "2026-11-26T01:55:37Z",
-      "apkSource": "uptodown",
-      "recommendedVersion": null,
-      "resigned": false
-    },
     "whatsapp-v2.26.44.92-arm64-v8a.apk": {
       "name": "whatsapp",
       "version": "2.26.44.92",
@@ -1007,10 +986,10 @@
       "subVariant": null,
       "packageName": "app.birdytv.android.youtube.tv",
       "patchSources": [
-        "BIRDY141/patches-2.7.3.mpp"
+        "BIRDY141/patches-2.8.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/BIRDY141/Birdy-Patches/releases/tag/v2.7.3"
+        "https://github.com/BIRDY141/Birdy-Patches/releases/tag/v2.8.0"
       ],
       "appliedPatches": [
         "BirdyTV settings and scripts",
@@ -1019,8 +998,8 @@
         "Disable start on boot",
         "Fix volume keys"
       ],
-      "originBuild": "260035",
-      "publishedAt": "2026-12-08T06:14:34Z",
+      "originBuild": "260036",
+      "publishedAt": "2026-12-09T03:53:06Z",
       "apkSource": "apkmirror",
       "recommendedVersion": "8.03.302",
       "experimental": false
@@ -1043,27 +1022,6 @@
       "originBuild": "260033",
       "publishedAt": "2026-12-06T00:24:10Z",
       "apkSource": "actions",
-      "recommendedVersion": null,
-      "resigned": false
-    },
-    "Duck.Detector-nightly-2026-12-06-d8597cbc.apk": {
-      "name": "duck-detector",
-      "version": "nightly-2026-12-06-d8597cbc",
-      "appKey": "duckdetector",
-      "appName": "Duck Detector",
-      "arch": "all",
-      "fileType": "APK",
-      "brandKey": "mirror",
-      "brandName": "Mirror",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.eltavine.duckdetector",
-      "patchSources": [],
-      "changelogs": [],
-      "appliedPatches": [],
-      "originBuild": "260034",
-      "publishedAt": "2026-12-07T00:31:43Z",
-      "apkSource": "github",
       "recommendedVersion": null,
       "resigned": false
     },
