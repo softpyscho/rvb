@@ -48,8 +48,7 @@
     "allow-resign": true,
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/stremio/stremio-2/",
     "uptodown-dlurl": "https://stremio-one.en.uptodown.com/android",
-    "apkpure-dlurl": "https://apkpure.com/stremio/com.stremio.one",
-    "enabled": false
+    "apkpure-dlurl": "https://apkpure.com/stremio/com.stremio.one"
   },
   "Mixplorer": {
     "arch": "arm64-v8a",
@@ -72,8 +71,7 @@
     "pkg-name": "com.mixplorer.addon.archive",
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/hootan-parsa/mix-archive/",
     "uptodown-dlurl": "https://mix-archive.en.uptodown.com/android",
-    "apkpure-dlurl": "https://apkpure.com/mix-archive/com.mixplorer.addon.archive",
-    "enabled": false
+    "apkpure-dlurl": "https://apkpure.com/mix-archive/com.mixplorer.addon.archive"
   },
   "Duck-Detector": {
     "arch": "all",
@@ -96,8 +94,7 @@
     "app-name": "Oxygen Customizer",
     "pkg-name": "it.dhd.oxygencustomizer",
     "actions-dlurl": "https://github.com/DHD2280/Oxygen-Customizer/actions/workflows/build_debug.yml",
-    "actions-artifact": "Dev \\(#[0-9]+\\)$",
-    "enabled": false
+    "actions-artifact": "Dev \\(#[0-9]+\\)$"
   },
   "WhatsApp": {
     "arch": "arm64-v8a",
@@ -255,6 +252,7 @@
     "badge-icon": "youtubetv",
     "version": "auto",
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/google-inc/youtube-for-android-tv-android-tv/",
-    "apkpure-dlurl": "https://apkpure.com/youtube-for-android-tv/com.google.android.youtube.tv"
+    "apkpure-dlurl": "https://apkpure.com/youtube-for-android-tv/com.google.android.youtube.tv",
+    "enabled": false
   }
 }
