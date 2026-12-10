@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-09T03:53:16Z"
+    "publishedAt": "2026-12-10T07:50:18Z"
   },
   "files": {
     "redotpay-v3.14.4-arm64-v8a.apk": {
@@ -1179,11 +1179,53 @@
       "patchSources": [],
       "changelogs": [],
       "appliedPatches": [],
-      "originBuild": "260035",
-      "publishedAt": "2026-12-08T06:14:34Z",
+      "originBuild": "260037",
+      "publishedAt": "2026-12-10T07:49:52Z",
       "apkSource": "apkmirror",
       "recommendedVersion": null,
       "resigned": true
+    },
+    "mix-archive-v3.25-arm64-v8a.apk": {
+      "name": "mix-archive",
+      "version": "3.25",
+      "appKey": "mixarchive",
+      "appName": "Mix Archive",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "mirror",
+      "brandName": "Mirror",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.mixplorer.addon.archive",
+      "patchSources": [],
+      "changelogs": [],
+      "appliedPatches": [],
+      "originBuild": "260037",
+      "publishedAt": "2026-12-10T07:49:52Z",
+      "apkSource": "apkmirror",
+      "recommendedVersion": null,
+      "resigned": false
+    },
+    "oxygen-customizer-vnightly-213-2216-all.apk": {
+      "name": "oxygen-customizer",
+      "version": "nightly-213-2216",
+      "appKey": "oxygencustomizer",
+      "appName": "Oxygen Customizer",
+      "arch": "all",
+      "fileType": "APK",
+      "brandKey": "mirror",
+      "brandName": "Mirror",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "it.dhd.oxygencustomizer",
+      "patchSources": [],
+      "changelogs": [],
+      "appliedPatches": [],
+      "originBuild": "260037",
+      "publishedAt": "2026-12-10T07:49:52Z",
+      "apkSource": "actions",
+      "recommendedVersion": null,
+      "resigned": false
     }
   }
 }
