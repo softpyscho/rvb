@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-10T07:50:18Z"
+    "publishedAt": "2026-12-11T09:21:49Z"
   },
   "files": {
     "redotpay-v3.14.4-arm64-v8a.apk": {
@@ -1004,27 +1004,6 @@
       "recommendedVersion": "8.03.302",
       "experimental": false
     },
-    "oxygen-customizer-vnightly-213-2212-all.apk": {
-      "name": "oxygen-customizer",
-      "version": "nightly-213-2212",
-      "appKey": "oxygencustomizer",
-      "appName": "Oxygen Customizer",
-      "arch": "all",
-      "fileType": "APK",
-      "brandKey": "mirror",
-      "brandName": "Mirror",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "it.dhd.oxygencustomizer",
-      "patchSources": [],
-      "changelogs": [],
-      "appliedPatches": [],
-      "originBuild": "260033",
-      "publishedAt": "2026-12-06T00:24:10Z",
-      "apkSource": "actions",
-      "recommendedVersion": null,
-      "resigned": false
-    },
     "instagram-morphe-v456.0.0.53.78-arm64-v8a.apk": {
       "name": "instagram-morphe",
       "version": "456.0.0.53.78",
@@ -1223,6 +1202,27 @@
       "appliedPatches": [],
       "originBuild": "260037",
       "publishedAt": "2026-12-10T07:49:52Z",
+      "apkSource": "actions",
+      "recommendedVersion": null,
+      "resigned": false
+    },
+    "oxygen-customizer-vnightly-214-2229-all.apk": {
+      "name": "oxygen-customizer",
+      "version": "nightly-214-2229",
+      "appKey": "oxygencustomizer",
+      "appName": "Oxygen Customizer",
+      "arch": "all",
+      "fileType": "APK",
+      "brandKey": "mirror",
+      "brandName": "Mirror",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "it.dhd.oxygencustomizer",
+      "patchSources": [],
+      "changelogs": [],
+      "appliedPatches": [],
+      "originBuild": "260038",
+      "publishedAt": "2026-12-11T09:21:40Z",
       "apkSource": "actions",
       "recommendedVersion": null,
       "resigned": false
