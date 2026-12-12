@@ -85,8 +85,7 @@
     "version": "latest",
     "github-dlurl": "https://github.com/eltavine/Duck-Detector-Refactoring",
     "github-release-regex": "^nightly-",
-    "github-newest": true,
-    "enabled": false
+    "github-newest": true
   },
   "Oxygen-Customizer": {
     "arch": "all",
