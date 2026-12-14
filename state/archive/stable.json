@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-13T07:42:13Z"
+    "publishedAt": "2026-12-14T08:08:35Z"
   },
   "files": {
     "redotpay-v3.14.4-arm64-v8a.apk": {
@@ -222,8 +222,8 @@
       "patchSources": [],
       "changelogs": [],
       "appliedPatches": [],
-      "originBuild": "260040",
-      "publishedAt": "2026-12-13T07:42:03Z",
+      "originBuild": "260041",
+      "publishedAt": "2026-12-14T08:08:24Z",
       "apkSource": "apkmirror",
       "recommendedVersion": null,
       "resigned": false
@@ -1116,8 +1116,8 @@
       "patchSources": [],
       "changelogs": [],
       "appliedPatches": [],
-      "originBuild": "260040",
-      "publishedAt": "2026-12-13T07:42:03Z",
+      "originBuild": "260041",
+      "publishedAt": "2026-12-14T08:08:24Z",
       "apkSource": "uptodown",
       "recommendedVersion": null,
       "resigned": false
@@ -1164,27 +1164,6 @@
       "recommendedVersion": null,
       "resigned": false
     },
-    "Duck.Detector-nightly-2026-12-12-78127480.apk": {
-      "name": "duck-detector",
-      "version": "nightly-2026-12-12-78127480",
-      "appKey": "duckdetector",
-      "appName": "Duck Detector",
-      "arch": "all",
-      "fileType": "APK",
-      "brandKey": "mirror",
-      "brandName": "Mirror",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.eltavine.duckdetector",
-      "patchSources": [],
-      "changelogs": [],
-      "appliedPatches": [],
-      "originBuild": "260039",
-      "publishedAt": "2026-12-12T09:52:02Z",
-      "apkSource": "github",
-      "recommendedVersion": null,
-      "resigned": false
-    },
     "oxygen-customizer-vnightly-214-2237-all.apk": {
       "name": "oxygen-customizer",
       "version": "nightly-214-2237",
@@ -1223,6 +1202,27 @@
       "appliedPatches": [],
       "originBuild": "260040",
       "publishedAt": "2026-12-13T07:42:03Z",
+      "apkSource": "github",
+      "recommendedVersion": null,
+      "resigned": false
+    },
+    "Duck.Detector-nightly-2026-12-14-e211482b.apk": {
+      "name": "duck-detector",
+      "version": "nightly-2026-12-14-e211482b",
+      "appKey": "duckdetector",
+      "appName": "Duck Detector",
+      "arch": "all",
+      "fileType": "APK",
+      "brandKey": "mirror",
+      "brandName": "Mirror",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.eltavine.duckdetector",
+      "patchSources": [],
+      "changelogs": [],
+      "appliedPatches": [],
+      "originBuild": "260041",
+      "publishedAt": "2026-12-14T08:08:24Z",
       "apkSource": "github",
       "recommendedVersion": null,
       "resigned": false
