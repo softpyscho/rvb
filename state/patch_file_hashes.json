@@ -4,7 +4,10 @@
       "com.paget96.batteryguru": "7ebd99930e8b33cb4891ab894b5156ab",
       "shared": "419b00daa7dd52bf4dfb8d8d2f279b24"
     },
-    "stable": {}
+    "stable": {
+      "com.paget96.batteryguru": "9fad4e56a6eacf6894b23807c4106137",
+      "shared": "419b00daa7dd52bf4dfb8d8d2f279b24"
+    }
   },
   "birdy141/birdy-patches": {
     "stable": {
