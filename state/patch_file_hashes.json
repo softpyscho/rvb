@@ -56,11 +56,11 @@
   "rushiranpise/morphe-patches": {
     "beta": {},
     "stable": {
-      "com.Splitwise.SplitwiseMobile": "dfa21e9a6594658071677df882af8676",
-      "com.adobe.scan.android": "dfa21e9a6594658071677df882af8676",
-      "com.cloudflare.onedotonedotonedotone": "f36f6725d225d52448f42f1ae2209e0a",
-      "com.oasisfeng.greenify": "bf866ba9cdc0971e30a7dba8cfb016ef",
-      "shared": "b337cf3aa24d7635804a8e2fa9435a93"
+      "com.Splitwise.SplitwiseMobile": "39f386dedc3a2e05fe0800afd6ee69e5",
+      "com.adobe.scan.android": "39f386dedc3a2e05fe0800afd6ee69e5",
+      "com.cloudflare.onedotonedotonedotone": "63de83676713bec4b8ac69540524f906",
+      "com.oasisfeng.greenify": "9cd385cdc826f5919f5c1b3b55f9bd8e",
+      "shared": "142f4b9ceb4675bd5bbb0397994772f5"
     }
   }
 }
