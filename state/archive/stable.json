@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-17T00:30:20Z"
+    "publishedAt": "2026-12-17T22:24:29Z"
   },
   "files": {
     "redotpay-v3.14.4-arm64-v8a.apk": {
@@ -145,16 +145,16 @@
       "subVariant": null,
       "packageName": "com.paget96.batteryguru",
       "patchSources": [
-        "arandomhooman/patches-1.53.0.mpp"
+        "arandomhooman/patches-1.54.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/arandomhooman/hoomans-morphe-patches/releases/tag/v1.53.0"
+        "https://github.com/arandomhooman/hoomans-morphe-patches/releases/tag/v1.54.0"
       ],
       "appliedPatches": [
         "Unlock PRO"
       ],
-      "originBuild": "260005",
-      "publishedAt": "2026-11-04T15:36:50Z",
+      "originBuild": "260045",
+      "publishedAt": "2026-12-17T22:24:07Z",
       "apkSource": "apkmirror",
       "recommendedVersion": "2.5.0.6",
       "experimental": false
@@ -222,8 +222,8 @@
       "patchSources": [],
       "changelogs": [],
       "appliedPatches": [],
-      "originBuild": "260044",
-      "publishedAt": "2026-12-17T00:30:03Z",
+      "originBuild": "260045",
+      "publishedAt": "2026-12-17T22:24:07Z",
       "apkSource": "apkmirror",
       "recommendedVersion": null,
       "resigned": false
@@ -1126,8 +1126,8 @@
       "patchSources": [],
       "changelogs": [],
       "appliedPatches": [],
-      "originBuild": "260044",
-      "publishedAt": "2026-12-17T00:30:03Z",
+      "originBuild": "260045",
+      "publishedAt": "2026-12-17T22:24:07Z",
       "apkSource": "uptodown",
       "recommendedVersion": null,
       "resigned": false
@@ -1213,6 +1213,48 @@
       "originBuild": "260043",
       "publishedAt": "2026-12-16T08:47:06Z",
       "apkSource": "github",
+      "recommendedVersion": null,
+      "resigned": false
+    },
+    "Duck.Detector-nightly-2026-12-17-78ac08c3.apk": {
+      "name": "duck-detector",
+      "version": "nightly-2026-12-17-78ac08c3",
+      "appKey": "duckdetector",
+      "appName": "Duck Detector",
+      "arch": "all",
+      "fileType": "APK",
+      "brandKey": "mirror",
+      "brandName": "Mirror",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.eltavine.duckdetector",
+      "patchSources": [],
+      "changelogs": [],
+      "appliedPatches": [],
+      "originBuild": "260045",
+      "publishedAt": "2026-12-17T22:24:07Z",
+      "apkSource": "github",
+      "recommendedVersion": null,
+      "resigned": false
+    },
+    "oxygen-customizer-vnightly-214-2239-all.apk": {
+      "name": "oxygen-customizer",
+      "version": "nightly-214-2239",
+      "appKey": "oxygencustomizer",
+      "appName": "Oxygen Customizer",
+      "arch": "all",
+      "fileType": "APK",
+      "brandKey": "mirror",
+      "brandName": "Mirror",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "it.dhd.oxygencustomizer",
+      "patchSources": [],
+      "changelogs": [],
+      "appliedPatches": [],
+      "originBuild": "260045",
+      "publishedAt": "2026-12-17T22:24:07Z",
+      "apkSource": "actions",
       "recommendedVersion": null,
       "resigned": false
     }
