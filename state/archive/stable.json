@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-18T22:26:14Z"
+    "publishedAt": "2026-12-19T21:43:52Z"
   },
   "files": {
     "redotpay-v3.14.4-arm64-v8a.apk": {
@@ -996,10 +996,10 @@
       "subVariant": null,
       "packageName": "app.birdytv.android.youtube.tv",
       "patchSources": [
-        "BIRDY141/patches-2.8.0.mpp"
+        "BIRDY141/patches-2.9.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/BIRDY141/Birdy-Patches/releases/tag/v2.8.0"
+        "https://github.com/BIRDY141/Birdy-Patches/releases/tag/v2.9.0"
       ],
       "appliedPatches": [
         "BirdyTV settings and scripts",
@@ -1008,8 +1008,8 @@
         "Disable start on boot",
         "Fix volume keys"
       ],
-      "originBuild": "260036",
-      "publishedAt": "2026-12-09T03:53:06Z",
+      "originBuild": "260047",
+      "publishedAt": "2026-12-19T21:43:40Z",
       "apkSource": "apkmirror",
       "recommendedVersion": "8.03.302",
       "experimental": false
@@ -1153,48 +1153,6 @@
       "recommendedVersion": null,
       "resigned": false
     },
-    "oxygen-customizer-vnightly-214-2237-all.apk": {
-      "name": "oxygen-customizer",
-      "version": "nightly-214-2237",
-      "appKey": "oxygencustomizer",
-      "appName": "Oxygen Customizer",
-      "arch": "all",
-      "fileType": "APK",
-      "brandKey": "mirror",
-      "brandName": "Mirror",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "it.dhd.oxygencustomizer",
-      "patchSources": [],
-      "changelogs": [],
-      "appliedPatches": [],
-      "originBuild": "260039",
-      "publishedAt": "2026-12-12T09:52:02Z",
-      "apkSource": "actions",
-      "recommendedVersion": null,
-      "resigned": false
-    },
-    "Duck.Detector-nightly-2026-12-17-78ac08c3.apk": {
-      "name": "duck-detector",
-      "version": "nightly-2026-12-17-78ac08c3",
-      "appKey": "duckdetector",
-      "appName": "Duck Detector",
-      "arch": "all",
-      "fileType": "APK",
-      "brandKey": "mirror",
-      "brandName": "Mirror",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.eltavine.duckdetector",
-      "patchSources": [],
-      "changelogs": [],
-      "appliedPatches": [],
-      "originBuild": "260045",
-      "publishedAt": "2026-12-17T22:24:07Z",
-      "apkSource": "github",
-      "recommendedVersion": null,
-      "resigned": false
-    },
     "oxygen-customizer-vnightly-214-2239-all.apk": {
       "name": "oxygen-customizer",
       "version": "nightly-214-2239",
@@ -1255,6 +1213,27 @@
       "originBuild": "260046",
       "publishedAt": "2026-12-18T22:26:06Z",
       "apkSource": "actions",
+      "recommendedVersion": null,
+      "resigned": false
+    },
+    "Duck.Detector-nightly-2026-12-19-69ba2596.apk": {
+      "name": "duck-detector",
+      "version": "nightly-2026-12-19-69ba2596",
+      "appKey": "duckdetector",
+      "appName": "Duck Detector",
+      "arch": "all",
+      "fileType": "APK",
+      "brandKey": "mirror",
+      "brandName": "Mirror",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.eltavine.duckdetector",
+      "patchSources": [],
+      "changelogs": [],
+      "appliedPatches": [],
+      "originBuild": "260047",
+      "publishedAt": "2026-12-19T21:43:40Z",
+      "apkSource": "github",
       "recommendedVersion": null,
       "resigned": false
     }
