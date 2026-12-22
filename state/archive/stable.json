@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-19T21:43:52Z"
+    "publishedAt": "2026-12-22T01:04:54Z"
   },
   "files": {
     "redotpay-v3.14.4-arm64-v8a.apk": {
@@ -1174,27 +1174,6 @@
       "recommendedVersion": null,
       "resigned": false
     },
-    "Duck.Detector-nightly-2026-12-18-3f94032c.apk": {
-      "name": "duck-detector",
-      "version": "nightly-2026-12-18-3f94032c",
-      "appKey": "duckdetector",
-      "appName": "Duck Detector",
-      "arch": "all",
-      "fileType": "APK",
-      "brandKey": "mirror",
-      "brandName": "Mirror",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.eltavine.duckdetector",
-      "patchSources": [],
-      "changelogs": [],
-      "appliedPatches": [],
-      "originBuild": "260046",
-      "publishedAt": "2026-12-18T22:26:06Z",
-      "apkSource": "github",
-      "recommendedVersion": null,
-      "resigned": false
-    },
     "oxygen-customizer-vnightly-214-2240-all.apk": {
       "name": "oxygen-customizer",
       "version": "nightly-214-2240",
@@ -1233,6 +1212,27 @@
       "appliedPatches": [],
       "originBuild": "260047",
       "publishedAt": "2026-12-19T21:43:40Z",
+      "apkSource": "github",
+      "recommendedVersion": null,
+      "resigned": false
+    },
+    "Duck.Detector-nightly-2026-12-21-e92d1988.apk": {
+      "name": "duck-detector",
+      "version": "nightly-2026-12-21-e92d1988",
+      "appKey": "duckdetector",
+      "appName": "Duck Detector",
+      "arch": "all",
+      "fileType": "APK",
+      "brandKey": "mirror",
+      "brandName": "Mirror",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.eltavine.duckdetector",
+      "patchSources": [],
+      "changelogs": [],
+      "appliedPatches": [],
+      "originBuild": "260048",
+      "publishedAt": "2026-12-22T01:04:46Z",
       "apkSource": "github",
       "recommendedVersion": null,
       "resigned": false
