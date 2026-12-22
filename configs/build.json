@@ -254,6 +254,7 @@
     "badge-icon": "youtubetv",
     "version": "auto",
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/google-inc/youtube-for-android-tv-android-tv/",
-    "apkpure-dlurl": "https://apkpure.com/youtube-for-android-tv/com.google.android.youtube.tv"
+    "apkpure-dlurl": "https://apkpure.com/youtube-for-android-tv/com.google.android.youtube.tv",
+    "enabled": false
   }
 }
