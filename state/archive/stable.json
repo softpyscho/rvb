@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-22T01:04:54Z"
+    "publishedAt": "2026-12-22T23:36:37Z"
   },
   "files": {
     "redotpay-v3.14.4-arm64-v8a.apk": {
@@ -222,8 +222,8 @@
       "patchSources": [],
       "changelogs": [],
       "appliedPatches": [],
-      "originBuild": "260046",
-      "publishedAt": "2026-12-18T22:26:06Z",
+      "originBuild": "260049",
+      "publishedAt": "2026-12-22T23:36:08Z",
       "apkSource": "apkmirror",
       "recommendedVersion": null,
       "resigned": false
@@ -241,15 +241,17 @@
       "subVariant": null,
       "packageName": "com.reddit.frontpage",
       "patchSources": [
-        "MorpheApp/patches-2.6.0.mpp"
+        "MorpheApp/patches-2.7.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0"
       ],
       "appliedPatches": [
         "Always show Hide",
         "App icon",
         "AutoModerator comments",
+        "Change start page",
+        "Chat bubbles",
         "Collapse all comments",
         "Collapsed page headers",
         "Colorize comment indent lines",
@@ -268,6 +270,7 @@
         "Disable post detail swipe",
         "Disable refresh on back to exit",
         "Disable screenshot popup",
+        "Disable swipe to delete notifications",
         "Disable trackers",
         "Double-tap to upvote",
         "Downloads",
@@ -300,6 +303,7 @@
         "Hide post buttons",
         "Hide sidebar components",
         "Hide suspension banner",
+        "Hide viewed posts",
         "High quality avatars",
         "High-contrast navigation buttons",
         "Home feed tabs",
@@ -309,6 +313,7 @@
         "Keyword filters",
         "Media viewer black background",
         "Media viewer fade",
+        "Navigation icon size",
         "Navigation label size",
         "Open links directly",
         "Open links externally",
@@ -334,6 +339,7 @@
         "Spoof signature",
         "Start as guest",
         "Subreddit filters",
+        "Swipe posts",
         "Swipe up for comments",
         "Tablet grid feed",
         "Theme",
@@ -341,10 +347,10 @@
         "Video playback speed",
         "Volume key navigation"
       ],
-      "originBuild": "260042",
-      "publishedAt": "2026-12-15T14:17:58Z",
+      "originBuild": "260049",
+      "publishedAt": "2026-12-22T23:36:08Z",
       "apkSource": "apkmirror",
-      "recommendedVersion": "2026.50.0",
+      "recommendedVersion": "2026.51.0",
       "experimental": false
     },
     "splitwise-morphe-v26.7.3-arm64-v8a.apk": {
@@ -1195,27 +1201,6 @@
       "recommendedVersion": null,
       "resigned": false
     },
-    "Duck.Detector-nightly-2026-12-19-69ba2596.apk": {
-      "name": "duck-detector",
-      "version": "nightly-2026-12-19-69ba2596",
-      "appKey": "duckdetector",
-      "appName": "Duck Detector",
-      "arch": "all",
-      "fileType": "APK",
-      "brandKey": "mirror",
-      "brandName": "Mirror",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.eltavine.duckdetector",
-      "patchSources": [],
-      "changelogs": [],
-      "appliedPatches": [],
-      "originBuild": "260047",
-      "publishedAt": "2026-12-19T21:43:40Z",
-      "apkSource": "github",
-      "recommendedVersion": null,
-      "resigned": false
-    },
     "Duck.Detector-nightly-2026-12-21-e92d1988.apk": {
       "name": "duck-detector",
       "version": "nightly-2026-12-21-e92d1988",
@@ -1234,6 +1219,48 @@
       "originBuild": "260048",
       "publishedAt": "2026-12-22T01:04:46Z",
       "apkSource": "github",
+      "recommendedVersion": null,
+      "resigned": false
+    },
+    "Duck.Detector-nightly-2026-12-22-eece7ac5.apk": {
+      "name": "duck-detector",
+      "version": "nightly-2026-12-22-eece7ac5",
+      "appKey": "duckdetector",
+      "appName": "Duck Detector",
+      "arch": "all",
+      "fileType": "APK",
+      "brandKey": "mirror",
+      "brandName": "Mirror",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.eltavine.duckdetector",
+      "patchSources": [],
+      "changelogs": [],
+      "appliedPatches": [],
+      "originBuild": "260049",
+      "publishedAt": "2026-12-22T23:36:08Z",
+      "apkSource": "github",
+      "recommendedVersion": null,
+      "resigned": false
+    },
+    "oxygen-customizer-vnightly-214-2241-all.apk": {
+      "name": "oxygen-customizer",
+      "version": "nightly-214-2241",
+      "appKey": "oxygencustomizer",
+      "appName": "Oxygen Customizer",
+      "arch": "all",
+      "fileType": "APK",
+      "brandKey": "mirror",
+      "brandName": "Mirror",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "it.dhd.oxygencustomizer",
+      "patchSources": [],
+      "changelogs": [],
+      "appliedPatches": [],
+      "originBuild": "260049",
+      "publishedAt": "2026-12-22T23:36:08Z",
+      "apkSource": "actions",
       "recommendedVersion": null,
       "resigned": false
     }
